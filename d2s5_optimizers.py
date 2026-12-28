@@ -100,6 +100,7 @@ print()
 print('확인: 순위는 학습률에 따라 바뀐다 — 어느 방법이 언제나 앞서는 것은 아니다')
 
 # 그림: 등고선 위의 세 길 (앞의 30걸음)
+# 가로 80칸 × 세로 60칸 격자의 모든 점의 x 좌표 표와 y 좌표 표
 gx, gy = np.meshgrid(np.linspace(-8, 11, 80), np.linspace(-1.6, 1.6, 60))
 fig, ax = plt.subplots(figsize=(7, 3.5), layout='constrained')
 ax.contour(gx, gy, 0.5 * (gx ** 2 + 25 * gy ** 2), levels=[1, 5, 15, 30, 50])

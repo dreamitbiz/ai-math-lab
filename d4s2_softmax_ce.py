@@ -25,7 +25,7 @@ def cross_entropy(Z, Y):
 def numeric_grad(f, Z, h=1e-5):
     """원소를 하나씩 조금 움직여 보는 중심차분"""
     G = np.zeros_like(Z)
-    for i in np.ndindex(Z.shape):
+    for i in np.ndindex(Z.shape):                    # 배열의 모든 칸 번호를 (행, 열) 꼴로 하나씩
         up, down = Z.copy(), Z.copy()
         up[i] += h
         down[i] -= h

@@ -19,6 +19,7 @@ mu, sd = X[tr].mean(axis=0), X[tr].std(axis=0, ddof=0)
 X = (X - mu) / sd
 Y = np.eye(2)[labels]                                # 원핫
 print('[1] 자료')
+# bincount 는 번호 0, 1 이 몇 번씩 나왔는지 센다
 print('학습', X[tr].shape, ' 검증', X[va].shape, ' 갈래마다', np.bincount(labels))
 
 

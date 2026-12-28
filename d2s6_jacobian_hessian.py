@@ -69,8 +69,10 @@ for name, grad in SHAPES:
         kind = '극소'
     elif np.all(lam < 0):
         kind = '극대'
-    else:
+    elif np.any(lam > 0) and np.any(lam < 0):
         kind = '안장점'
+    else:
+        kind = '판단 못 함(고유값에 0 이 있음)'
     print(f'{name}: H = {H.tolist()}, 고유값 {show(lam)} → {kind}')
 
 # (5) 직선 맞추기의 손실은 볼록하다: H = (2/n) XᵀX 의 고유값이 모두 0 이상

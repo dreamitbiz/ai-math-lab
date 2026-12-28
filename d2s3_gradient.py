@@ -89,6 +89,7 @@ print()
 print('확인: 가장 크게 오르는 방향의 변화율이 기울기 벡터의 길이와 같다')
 
 # 그림: 등고선과 내리막 화살표 (가로세로 눈금을 같게 해야 직각이 직각으로 보인다)
+# 가로 80칸 × 세로 60칸 격자의 모든 점의 x 좌표 표와 y 좌표 표
 gx, gy = np.meshgrid(np.linspace(-5, 5, 80), np.linspace(-3, 3, 60))
 fig, ax = plt.subplots(figsize=(6, 4), layout='constrained')
 ax.contour(gx, gy, q([gx, gy]), levels=[2, 5, 10, 20, 30])
